@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BatallaNaval")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdc53d131dbcf09a1f75fbeac36821a9df12aba9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59cf1c142059a38970113dc71b21299b8cd5247f")]
 [assembly: System.Reflection.AssemblyProductAttribute("BatallaNaval")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BatallaNaval")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
