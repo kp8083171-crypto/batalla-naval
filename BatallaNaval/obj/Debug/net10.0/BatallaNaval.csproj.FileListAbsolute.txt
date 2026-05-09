@@ -1,0 +1,14 @@
+C:\Programaion c#\batalla naval\BatallaNaval\bin\Debug\net10.0\BatallaNaval.exe
+C:\Programaion c#\batalla naval\BatallaNaval\bin\Debug\net10.0\BatallaNaval.deps.json
+C:\Programaion c#\batalla naval\BatallaNaval\bin\Debug\net10.0\BatallaNaval.runtimeconfig.json
+C:\Programaion c#\batalla naval\BatallaNaval\bin\Debug\net10.0\BatallaNaval.dll
+C:\Programaion c#\batalla naval\BatallaNaval\bin\Debug\net10.0\BatallaNaval.pdb
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.AssemblyInfoInputs.cache
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.AssemblyInfo.cs
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.csproj.CoreCompileInputs.cache
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.dll
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\refint\BatallaNaval.dll
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.pdb
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\BatallaNaval.genruntimeconfig.cache
+C:\Programaion c#\batalla naval\BatallaNaval\obj\Debug\net10.0\ref\BatallaNaval.dll
